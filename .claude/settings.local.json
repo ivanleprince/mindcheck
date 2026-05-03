@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"D:\\\\mindcheck_app\\\\mindcheck_backend\" -Recurse -Force | ForEach-Object { $_.FullName })",
+      "PowerShell(curl *)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://127.0.0.1:8000/api/assessments/questions/\" -Method GET | ConvertTo-Json)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+Django>=4.2
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.3
+psycopg2-binary>=2.9
+reportlab>=4.0
+nltk>=3.8
